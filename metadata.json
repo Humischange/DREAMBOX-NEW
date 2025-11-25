@@ -1,0 +1,8 @@
+{
+  "name": "Copy of DreamBox AI",
+  "description": "An AI-Powered Print-on-Demand PWA enabling users to create unique designs using generative AI and apply them to physical products.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
